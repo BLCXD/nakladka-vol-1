@@ -1,0 +1,7 @@
+{
+  "uuid": "macos-dock@waveproject.rf.gd",
+  "name": "macOS Dock",
+  "description": "Minimalny, wysrodkowany dock w stylu macOS z powiększaniem ikon.",
+  "shell-version": ["46"],
+  "version": 1
+}
